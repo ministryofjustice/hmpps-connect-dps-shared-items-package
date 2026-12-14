@@ -11,6 +11,7 @@ import type { AddressAutosuggestResponse } from '../dist/types/public/addressAut
 import { getAlertFlagLabelsForAlerts } from '../dist/index.esm.js'
 
 const { css } = sass.compile('preview/client.scss', {
+  importers: [new sass.NodePackageImporter()],
   loadPaths: ['.', 'node_modules'],
 })
 
