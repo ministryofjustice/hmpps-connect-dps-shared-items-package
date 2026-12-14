@@ -1,6 +1,6 @@
-@use 'govuk-frontend/dist/govuk' with (
+@use 'pkg:govuk-frontend' with (
   $govuk-global-styles: true,
   $govuk-page-width: 1170px,
 );
-@use '@ministryofjustice/frontend/moj/all';
+@use 'pkg:@ministryofjustice/frontend';
 @use '../dist/assets/scss/all' as dps-shared-items;
