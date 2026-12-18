@@ -58,7 +58,7 @@
     "@rollup/plugin-typescript": "^12.3.0",
     "@tsconfig/node26": "26.0.2",
     "@types/jest": "^30.0.0",
-    "@types/nunjucks": "3.2.6",
+    "@types/nunjucks": "3.2.7",
     "@types/superagent": "^8.1.11",
     "govuk-frontend": "6.6.0",
     "jest": "^30.4.2",
