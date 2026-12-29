@@ -52,34 +52,34 @@
     "@ministryofjustice/frontend": "13.1.0",
     "@ministryofjustice/frontend-types": "2.1.1",
     "@ministryofjustice/hmpps-precommit-hooks": "3.1.0",
-    "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-multi-entry": "^7.1.0",
-    "@rollup/plugin-node-resolve": "^16.0.3",
-    "@rollup/plugin-typescript": "^12.3.0",
+    "@rollup/plugin-commonjs": "^29.1.2",
+    "@rollup/plugin-multi-entry": "^7.2.0",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "@rollup/plugin-typescript": "^12.4.0",
     "@tsconfig/node26": "26.0.2",
     "@types/jest": "^30.0.0",
     "@types/nunjucks": "3.2.7",
     "@types/superagent": "^8.1.11",
     "govuk-frontend": "6.6.0",
-    "jest": "^30.4.2",
-    "jest-html-reporter": "^4.4.0",
+    "jest": "^30.5.2",
+    "jest-html-reporter": "^4.4.3",
     "jest-junit": "^17.0.0",
-    "lint-staged": "^17.2.0",
+    "lint-staged": "^17.7.1",
     "nock": "15.0.7",
     "nunjucks": "3.2.4",
-    "rollup": "5.1.0",
     "rollup-plugin-copy": "3.5.0",
     "rollup-plugin-dts": "6.5.1",
     "rollup-plugin-scss": "4.0.1",
-    "sass": "2.2.0",
+    "sass": "2.3.0",
     "ts-jest": "29.4.15",
-    "tslib": "^2.8.1",
+    "tslib": "^2.9.1",
     "typescript": "6.0.3"
   },
   "dependencies": {
     "@ministryofjustice/hmpps-rest-client": "2.3.0",
     "@types/bunyan": "^1.8.11",
     "fuse.js": "7.5.0",
+    "rollup": "4.71.1",
     "superagent": "10.4.2"
   },
   "peerDependencies": {
@@ -87,7 +87,8 @@
     "govuk-frontend": ">=6.2"
   },
   "overrides": {
-    "brace-expansion": ">=5.0.12"
+    "glob@10 || 13": "^14.0.7",
+    "minimatch@10 || 11": "^11.0.10"
   },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
